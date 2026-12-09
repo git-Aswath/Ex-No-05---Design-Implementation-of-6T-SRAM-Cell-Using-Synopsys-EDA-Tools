@@ -62,8 +62,7 @@ The aim is to design and implement a 6T SRAM (Static Random-Access Memory) cell 
 
 ## Output
 #### 1. Transient Analysis Output:
-
-  <img width="1600" height="738" alt="WhatsApp Image 2026-11-06 at 12 06 49 PM" src="https://github.com/user-attachments/assets/4473f801-3237-4984-8942-038a989b08a8" />
+  <img width="1534" height="650" alt="EXP5 -  Output Waveform" src="https://github.com/user-attachments/assets/5629e420-11c2-4019-a47e-bfed7cc9ebb6" />
 
 
 
